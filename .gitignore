@@ -1,0 +1,116 @@
+# ============================================================
+# Python cache and compiled files
+# ============================================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ============================================================
+# Virtual environments
+# ============================================================
+
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# ============================================================
+# Jupyter Notebook
+# ============================================================
+
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# Do not ignore the main project notebook
+# notebooks/Retail_Sales_Analytics_EDA.ipynb
+
+# Ignore only temporary executed notebooks
+*_executed.ipynb
+*.nbconvert.ipynb
+
+# ============================================================
+# Project datasets
+# ============================================================
+
+# Original Excel dataset
+data/raw/*.xlsx
+data/raw/*.xls
+
+# Generated processed datasets
+data/processed/*.csv
+data/processed/*.xlsx
+
+# ============================================================
+# Python packaging and build files
+# ============================================================
+
+.Python
+build/
+dist/
+downloads/
+.eggs/
+*.egg-info/
+*.egg
+MANIFEST
+*.whl
+
+# ============================================================
+# Testing and coverage
+# ============================================================
+
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+
+# ============================================================
+# IDE and editor files
+# ============================================================
+
+.vscode/
+.idea/
+.spyderproject
+.spyproject
+.ropeproject
+
+# Temporary editor files
+*.swp
+*.swo
+*~
+*.bak
+tempCodeRunnerFile.py
+
+# ============================================================
+# Operating system files
+# ============================================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================================
+# Logs and temporary files
+# ============================================================
+
+*.log
+*.tmp
+*.temp
+
+# ============================================================
+# Streamlit secrets
+# ============================================================
+
+.streamlit/secrets.toml
