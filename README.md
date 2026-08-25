@@ -182,7 +182,7 @@ retail-sales-analytics-eda/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/retail-sales-analytics-eda.git
+git clone https://github.com/Bindubs807/retail-sales-analytics-eda.git
 cd retail-sales-analytics-eda
 ```
 
